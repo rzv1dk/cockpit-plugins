@@ -1,3 +1,5 @@
+> **This repository has moved to [rzv1dk/cockpit-media-manager](https://github.com/rzv1dk/cockpit-media-manager).** New versions, issues and releases are there. This copy is kept, read-only, so older installs and links still find their way; installing or updating from Cockpit already uses the new repository.
+
 # Cockpit Media Manager
 
 Media Manager groups Prowlarr, qBittorrent, encoding, library renaming, audio-language operations and YouTube shortcuts in Cockpit.
